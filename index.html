@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYBE — Your Vibe. Your People.</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <img src="assets/logo.svg" class="logo" alt="VYBE Logo">
+    <span>VYBE</span>
+  </nav>
+
+  <main id="landing">
+    <h1>Your vibe. <span>Your people.</span></h1>
+    <p>Match the vibe. Meet real people. Build your circle.</p>
+
+    <div class="buttons">
+      <button onclick="showAuth()">Get Started</button>
+      <button class="ghost" onclick="showAuth()">Login</button>
+    </div>
+  </main>
+
+  <section id="features">
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Smart Matching</h3>
+      <p>Connect with people who share your vibe and interests</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Real Conversations</h3>
+      <p>Focus on authentic chats, not random spammy talking</p>
+    </div>
+    <div class="card">
+      <div class="icon">👥</div>
+      <h3>Your Circle</h3>
+      <p>Save people, reconnect, build real connections</p>
+    </div>
+  </section>
+
+  <section id="auth" class="hidden">
+    <h2>Create your VYBE</h2>
+
+    <input type="text" placeholder="Username">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <h3>Select your vibe</h3>
+    <div class="vibes">
+      <button>Chill 😌</button>
+      <button>Deep 💭</button>
+      <button>Fun 😂</button>
+      <button>Chaos 🤪</button>
+    </div>
+
+    <button class="primary">Continue</button>
+  </section>
+
+</body>
+<script src="script.js"></script>
+</html>
